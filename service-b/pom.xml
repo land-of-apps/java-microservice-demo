@@ -36,4 +36,24 @@
         </plugins>
     </build>
 
+    <profiles>
+        <profile>
+            <id>appmap</id>
+            <properties>
+                <appmap.agent.path>${user.home}/.appmap/lib/java/appmap.jar</appmap.agent.path>
+            </properties>
+            <build>
+                <plugins>
+                    <plugin>
+                        <groupId>org.springframework.boot</groupId>
+                        <artifactId>spring-boot-maven-plugin</artifactId>
+                        <configuration>
+                            <jvmArguments>-javaagent:${appmap.agent.path}</jvmArguments>
+                        </configuration>
+                    </plugin>
+                </plugins>
+            </build>
+        </profile>
+    </profiles>
+
 </project>

@@ -1,0 +1,4 @@
+name: "service-a"
+packages:
+- path: "com.example.servicea"
+appmap_dir: "tmp/appmap"

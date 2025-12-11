@@ -20,3 +20,6 @@ buildNumber.properties
 # Logs
 *.log
 hs_err_pid*
+
+# Appmaps
+*/tmp/appmap
